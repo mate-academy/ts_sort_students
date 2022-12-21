@@ -5,7 +5,7 @@
   "main": "src/sortStudents.ts",
   "scripts": {
     "init": "mate-scripts init",
-    "start": "mate-scripts start",
+    "start": "node init && mate-scripts start",
     "test:only": "mate-scripts test",
     "update": "mate-scripts update",
     "postinstall": "npm run update",
