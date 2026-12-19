@@ -34,10 +34,12 @@ export function sortStudents(
 
     switch (sortBy) {
       case SortType.Name:
-        comparison = a.name.localeCompare(b.name);
-        break;
       case SortType.Surname:
-        comparison = a.surname.localeCompare(b.surname);
+        {
+          const field = sortBy === SortType.Name ? 'name' : 'surname';
+
+          comparison = a[field].localeCompare(b[field]);
+        }
         break;
       case SortType.Age:
         comparison = a.age - b.age;
